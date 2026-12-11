@@ -1,0 +1,16 @@
+# KwanTalk
+
+- [Tạo bài học riêng](create-lesson)
+- [Tạo bài từ video/ghi âm](record-audio)
+- [AI kiểm tra câu đã dán](ai-review)
+- [Ôn tập và luyện lại](review)
+- [Chế độ nói / chấm phát âm](speaking-mode)
+- [Chọn giọng đọc và tốc độ](choose-voice)
+- [Giọng đám mây tiếng Anh](cloud-voice)
+- [Bài cộng đồng](community)
+- [Lấy bài từ JP Tutor](jp-tutor-feed)
+- [Sao lưu và chuyển máy](backup)
+- [Cài app lên điện thoại (PWA)](install-pwa)
+- [Giữ màn hình sáng](screen-on)
+- [Giao diện sáng/tối](theme)
+- [Trang chủ](Home)
